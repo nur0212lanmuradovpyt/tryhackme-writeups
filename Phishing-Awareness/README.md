@@ -1,61 +1,61 @@
-# TryHackMe — Advent of Cyber 2026 (Day 3: Phishing Awareness)
+# TryHackMe — Advent of Cyber 2026 (Gün 3: Fişinq Maarifləndirilməsi)
 
-- **Room:** `phishing-aoc2026-o2380uhfet`
-- **Focus:** Social engineering, phishing red flags, link inspection, and inbox triage
-
----
-
-## Key Terminology (Highlighted Terms)
-
-- **Social Engineering:** Manipulating human psychology rather than exploiting technical software flaws to trick people into revealing sensitive data or performing unsafe actions.
-- **AI (Artificial Intelligence):** Used by modern attackers to generate polished, personalized, and grammatically flawless phishing emails at scale, removing traditional "bad spelling" giveaways.
-- **Phishing:** A fraudulent electronic message (typically email) disguised as a trusted source to steal credentials, money, or system access.
-- **SOC (Security Operations Center):** The centralized team and facility responsible for monitoring, detecting, analyzing, and responding to cybersecurity incidents in real time.
+- **Otaq (Room):** `phishing-aoc2026-o2380uhfet`
+- **Mövzu:** Sosial mühəndislik, fişinq əlamətləri, keçidlərin (linklərin) yoxlanılması və gələnlər qutusunun analizi
 
 ---
 
-## Task 2 — Why Phishing Works
+## Əsas Terminlər (Altı Qırıq Xətlə İşarələnmiş Sözlər)
 
-### Summary
-- Phishing relies on persuasion rather than hacking code or firewalls.
-- Attackers combine three psychological levers: **Authority**, **Tempting Offer**, and **Urgency**.
-- Typical phishing lifecycle: **Pick the target → Build the bait → Send it out → The hook → The payoff**.
-
-### Questions & Answers
-1. **Phishing tricks a person into acting rather than breaking into software. What is the general category of attack this makes it?**
-   - **Answer:** `social engineering`
-2. **The Wareville email pushes readers to act before the offer disappears. Which persuasion lever does that time pressure create?**
-   - **Answer:** `urgency`
-3. **The Google and Facebook fraud reached the staff who paid the invoices, never the security teams. Phishing therefore targets ______ rather than machines?**
-   - **Answer:** `people`
+- **Social Engineering (Sosial mühəndislik):** Sistemdəki proqram boşluğunu deyil, insan psixologiyasını (inam, qorxu, tələskənlik) manipulyasiya edərək həssas məlumatları əldə etmə və ya istifadəçiyə təhlükəli əməliyyat etdirmə üsulu.
+- **AI (Süni intellekt):** Müasir hücumçuların qrammatik səhvsiz, fərdiləşdirilmiş və inandırıcı saxta məktubları kütləvi şəkildə hazırlamaq üçün istifadə etdiyi texnologiya (bu səbəbdən artıq təkcə orfoqrafik səhvlərə baxmaq kifayət etmir).
+- **Phishing (Fişinq):** Özünü etibarlı qurum və ya şəxs kimi göstərərək istifadəçini saxta linkə klikləməyə, şifrə daxil etməyə və ya ödəniş etməyə sövq edən elektron kiberdələduzluq növü.
+- **SOC (Security Operations Center — Təhlükəsizlik Əməliyyatları Mərkəzi):** Təşkilatın şəbəkə və sistemlərini 24/7 izləyən, kiberhücumları aşkarlayıb qarşısını alan mərkəzləşdirilmiş təhlükəsizlik komandası.
 
 ---
 
-## Task 3 — Reading the Red Flags
+## Task 2 — Fişinq Niyə İşə Yarayır? (Why Phishing Works)
 
-### Summary
-- **Real Sender vs. Display Name:** Always expand and check the actual email address behind friendly labels (e.g., `TBFC HR`).
-- **Lookalike Domains:** Watch out for subtle character swaps or extra words (e.g., `warevi1le.thm` using `1` or capital `I` instead of `l`, `wareville-hr.thm`, or `warevile.thm`).
-- **Masked Links:** Hover over links on desktop (or long-press on mobile) to preview the real destination URL before clicking.
-- **Urgency & Generic Greetings:** Treat pressure tactics and generic greetings (`"Dear Customer"`) as warning signs.
-- **Second Channel Verification:** Verify unexpected, urgent requests using a separate, trusted communication method.
+### Xülasə
+- Fişinq proqram kodunu və ya təhlükəsizlik divarını (firewall) sındırmağa yox, insanı inandırmağa əsaslanır.
+- Hücumçular üç əsas psixoloji təsir mexanizmindən istifadə edir: **Səlahiyyət (Authority)**, **Cəlbedici təklif (Tempting Offer)** və **Təciliyyət (Urgency)**.
+- Tipik fişinq kampaniyasının mərhələləri: **Hədəfi seç → Tələni hazırla → Göndər → Qarmağa sal (linkə kliklət) → Nəticəni əldə et**.
 
-### Questions & Answers
-1. **On a desktop, what action lets you preview a link's true destination without clicking it?**
-   - **Answer:** `hover`
-2. **An email's display name reads TBFC HR, but the real address ends in @warevi1le.thm with a capital I (`I`) where the lowercase l (`l`) should be used instead. What kind of deceptive domain is this?**
-   - **Answer:** `lookalike domain`
-3. **You get an unexpected, urgent request that claims to be from your employer. Before acting, you should confirm it through a separate, known-good route. What is this route called?**
-   - **Answer:** `second channel`
+### Suallar və Cavablar
+1. **Fişinq proqram təminatını sındırmaq əvəzinə insanı hərəkətə keçməyə aldadır. Bu, hansı ümumi hücum kateqoriyasına aiddir?**
+   - **Cavab:** `social engineering`
+2. **Wareville e-poçtu oxucuları təklif bitməzdən əvvəl hərəkətə keçməyə məcbur edir. Bu zaman təzyiqi hansı inandırma mexanizmini yaradır?**
+   - **Cavab:** `urgency`
+3. **Google və Facebook dələduzluğu təhlükəsizlik komandalarına yox, hesab-fakturaları ödəyən əməkdaşlara yönəlmişdi. Beləliklə, fişinq maşınları deyil, ______ hədəf alır?**
+   - **Cavab:** `people`
 
 ---
 
-## Task 4 — The Verdict (Wareville Inbox)
+## Task 3 — Təhlükə Siqnallarını Oxumaq (Reading the Red Flags)
 
-### Summary
-- Triaged 11 simulated emails in the Wareville inbox by inspecting sender addresses, destination domains, urgency cues, and context.
-- **Key Rule:** Verify the **source**, verify the **destination**, then verify the **request** — judge the sender and link, not just the tone or grammar.
+### Xülasə
+- **Real Göndərən və Görünən Ad (Display Name):** E-poçtun başlığındakı tanış adın (məsələn, `TBFC HR`) arxasında gizlənən həqiqi e-poçt ünvanını mütləq genişləndirib yoxlamaq lazımdır.
+- **Oxşar Domenlər (Lookalike Domains):** Hərf dəyişikliklərinə və əlavə sözlərə diqqət yetirin (məsələn, `wareville.thm` əvəzinə kiçik `l` yerinə `1` və ya böyük `I` yazılan `warevi1le.thm`, `wareville-hr.thm` və ya `warevile.thm`).
+- **Gizlədilmiş Keçidlər (Masked Links):** Klikləməzdən əvvəl kompüterdə siçanı linkin üzərinə gətirərək (**hover**), telefonda isə basılı saxlayaraq (long-press) əsl ünvanı yoxlayın.
+- **Təciliyyət və Ümumi Müraciətlər:** Tələsdirən ifadələrə və adınız əvəzinə yazılan ümumi müraciətlərə (`"Dear Customer"`) şübhə ilə yanaşın.
+- **İkinci Kanal Yoxlaması (Second Channel):** Gözlənilməz və təcili tələbləri məktubdakı əlaqə vasitələri ilə yox, əvvəldən etibar etdiyiniz ayrı bir əlaqə kanalı (məsələn, rəsmi telefon nömrəsi) ilə təsdiqləyin.
 
-### Questions & Answers
-1. **What is the flag the Wareville inbox reveals once you clear the pass threshold?**
-   - **Answer:** `THM{wareville_mcskidy_last_line_of_defense}`
+### Suallar və Cavablar
+1. **Kompüterdə klikləmədən keçidin əsl ünvanını görməyə imkan verən hərəkət hansıdır?**
+   - **Cavab:** `hover`
+2. **E-poçtun görünən adı TBFC HR oxunur, lakin əsl ünvan kiçik `l` əvəzinə böyük `I` ilə `@warevi1le.thm` kimi bitir. Bu aldadıcı domen növü necə adlanır?**
+   - **Cavab:** `lookalike domain`
+3. **İşəgötürəninizdən gəldiyini iddia edən gözlənilməz, təcili bir sorğu alırsınız. Hərəkətə keçməzdən əvvəl bunu ayrı, etibarlı bir yolla təsdiqləməlisiniz. Bu yol necə adlanır?**
+   - **Cavab:** `second channel`
+
+---
+
+## Task 4 — Yekun Qərar (The Verdict — Wareville Gələnlər Qutusu)
+
+### Xülasə
+- Wareville gələnlər qutusundakı 11 simulyasiya edilmiş e-poçt göndərən ünvanı, hədəf domeni, təciliyyət əlamətləri və kontekstə görə analiz edildi[cite: 16].
+- **Əsas Qayda:** Əvvəlcə **mənbəni (source)**, sonra **hədəf ünvanı (destination)**, daha sonra isə **tələbi (request)** yoxlayın — məktubun tonuna və ya qrammatikasına yox, göndərənə və keçidə əsasən qərar verin[cite: 16].
+
+### Suallar və Cavablar
+1. **Keçid həddini tamamladıqdan sonra Wareville gələnlər qutusunun göstərdiyi bayraq (flag) nədir?**
+   - **Cavab:** `THM{wareville_mcskidy_last_line_of_defense}`[cite: 16]
