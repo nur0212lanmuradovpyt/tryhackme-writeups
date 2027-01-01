@@ -44,18 +44,7 @@
 1. **Kompüterdə klikləmədən keçidin əsl ünvanını görməyə imkan verən hərəkət hansıdır?**
    - **Cavab:** `hover`
 2. **E-poçtun görünən adı TBFC HR oxunur, lakin əsl ünvan kiçik `l` əvəzinə böyük `I` ilə `@warevi1le.thm` kimi bitir. Bu aldadıcı domen növü necə adlanır?**
-   - **Cavab:** `lookalike domain`
+   - **Cavab:** `lookalike domain(Lookalike Domains)`
 3. **İşəgötürəninizdən gəldiyini iddia edən gözlənilməz, təcili bir sorğu alırsınız. Hərəkətə keçməzdən əvvəl bunu ayrı, etibarlı bir yolla təsdiqləməlisiniz. Bu yol necə adlanır?**
-   - **Cavab:** `second channel`
+   - **Cavab:** `second channel(İkinci Kanal Yoxlaması)` 
 
----
-
-## Task 4 — Yekun Qərar (The Verdict — Wareville Gələnlər Qutusu)
-
-### Xülasə
-- Wareville gələnlər qutusundakı 11 simulyasiya edilmiş e-poçt göndərən ünvanı, hədəf domeni, təciliyyət əlamətləri və kontekstə görə analiz edildi[cite: 16].
-- **Əsas Qayda:** Əvvəlcə **mənbəni (source)**, sonra **hədəf ünvanı (destination)**, daha sonra isə **tələbi (request)** yoxlayın — məktubun tonuna və ya qrammatikasına yox, göndərənə və keçidə əsasən qərar verin[cite: 16].
-
-### Suallar və Cavablar
-1. **Keçid həddini tamamladıqdan sonra Wareville gələnlər qutusunun göstərdiyi bayraq (flag) nədir?**
-   - **Cavab:** `THM{wareville_mcskidy_last_line_of_defense}`[cite: 16]
