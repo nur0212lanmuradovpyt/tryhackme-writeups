@@ -5,7 +5,7 @@
 
 ---
 
-## Əsas Terminlər (Altı Qırıq Xətlə İşarələnmiş Sözlər)
+## Əsas Terminlər (Oyrenilmesi vacib sozler)
 
 - **Social Engineering (Sosial mühəndislik):** Sistemdəki proqram boşluğunu deyil, insan psixologiyasını (inam, qorxu, tələskənlik) manipulyasiya edərək həssas məlumatları əldə etmə və ya istifadəçiyə təhlükəli əməliyyat etdirmə üsulu.
 - **AI (Süni intellekt):** Müasir hücumçuların qrammatik səhvsiz, fərdiləşdirilmiş və inandırıcı saxta məktubları kütləvi şəkildə hazırlamaq üçün istifadə etdiyi texnologiya (bu səbəbdən artıq təkcə orfoqrafik səhvlərə baxmaq kifayət etmir).
