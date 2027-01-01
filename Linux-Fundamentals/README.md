@@ -6,7 +6,7 @@
 
 ---
 
-## Əsas Terminlər (Altı Qırıq Xətlə İşarələnmiş Sözlər)
+## Əsas Terminlər (Oyrenilmesi vacib sozler)
 
 - **SOC (Security Operations Center — Təhlükəsizlik Əməliyyatları Mərkəzi):** Təşkilatın bütün cihazlarını, şəbəkəsini və sistemlərini inventarlaşdıran, kiberhücumları 24/7 izləyən və qarşısını alan təhlükəsizlik komandası.
 - **Linux Fayl Sistemi (Linux File System):** Linux əməliyyat sistemində qovluqların və faylların kök qovluqdan (`/`) başlayaraq iyerarxik ağac quruluşunda təşkil edilməsi.
